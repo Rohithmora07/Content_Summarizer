@@ -1,0 +1,3 @@
+Summary generation is a useful way to distill long text into a shorter form. This sample text is intended to show how the summarizer works. It includes several sentences with repeated ideas so that frequency scoring can identify important content.
+
+The purpose selector allows different summary styles for executive, student, or social consumption. Executive summaries are concise. Student summaries provide a bit more detail. Social summaries are easy to read.
